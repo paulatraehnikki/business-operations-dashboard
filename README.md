@@ -9,11 +9,15 @@
 
 *Less scattered information. More clarity, accountability, and control.*
 
-![Google Sheets](https://img.shields.io/badge/Google_Sheets-DCE8D8?style=for-the-badge&logo=googlesheets&logoColor=43594B)
-![Apps Script](https://img.shields.io/badge/Apps_Script-DCE5ED?style=for-the-badge&logo=googleappsscript&logoColor=49576B)
-![Operations](https://img.shields.io/badge/Business_Operations-E9E4D8?style=for-the-badge&logoColor=49576B)
+![Google Sheets](https://img.shields.io/badge/GOOGLE%20SHEETS-DCE8D8?style=for-the-badge&logo=googlesheets&logoColor=49576B)
+![Apps Script](https://img.shields.io/badge/APPS%20SCRIPT-DCE5ED?style=for-the-badge&logo=googleappsscript&logoColor=49576B)
+![Business Operations](https://img.shields.io/badge/BUSINESS%20OPERATIONS-E9E4D8?style=for-the-badge)
 
-[![Explore workspace](https://img.shields.io/badge/EXPLORE_THE_WORKSPACE-49576B?style=for-the-badge&logo=googlesheets&logoColor=white)](https://docs.google.com/spreadsheets/d/1SYCM_exF-We3dLR6ql4Oky4aXHipGcwaAVn_unMTmWU/edit?usp=sharing)
+<a href="https://docs.google.com/spreadsheets/d/1SYCM_exF-We3dLR6ql4Oky4aXHipGcwaAVn_unMTmWU/edit?usp=sharing">
+<img src="https://img.shields.io/badge/EXPLORE%20THE%20WORKSPACE-49576B?style=for-the-badge&logo=googlesheets&logoColor=white">
+</a>
+
+<br><br>
 
 <sub>Independent portfolio project · Simulated business environment</sub>
 
@@ -21,7 +25,7 @@
 
 ---
 
-![Overview](https://img.shields.io/badge/01-THE_OVERVIEW-DCE8D8?style=for-the-badge&labelColor=49576B)
+![01](https://img.shields.io/badge/01-THE%20OVERVIEW-49576B?style=for-the-badge&labelColor=49576B&color=DCE8D8)
 
 ## Operations, without the unnecessary complexity.
 
@@ -31,34 +35,7 @@ The workspace brings together task management, team accountability, milestone tr
 
 <div align="center">
 
-<table>
-<tr>
-<td align="center" width="25%">
-
-### 48
-Task Records
-
-</td>
-<td align="center" width="25%">
-
-### 04
-Business Divisions
-
-</td>
-<td align="center" width="25%">
-
-### 05
-Team Members
-
-</td>
-<td align="center" width="25%">
-
-### 06
-Workspace Modules
-
-</td>
-</tr>
-</table>
+<img src="./design/statistics.svg" alt="48 task records, 4 business divisions, 5 team members and 6 workspace modules" width="100%">
 
 <sub>Figures represent simulated project data, not client results.</sub>
 
@@ -66,211 +43,224 @@ Workspace Modules
 
 ---
 
-![Problem](https://img.shields.io/badge/02-THE_BUSINESS_PROBLEM-DCE5ED?style=for-the-badge&labelColor=49576B)
+![02](https://img.shields.io/badge/02-THE%20BUSINESS%20CHALLENGE-DCE5ED?style=for-the-badge&labelColor=49576B)
 
-## The challenge behind the build
+## Turning scattered information into a structured system
 
-When operational information is scattered across multiple spreadsheets and conversations, teams can struggle with:
+Growing businesses often struggle with operational visibility when information is distributed across multiple spreadsheets, messages, and individual task lists.
+
+This project explores a practical solution to common operational challenges:
 
 - Unclear task ownership and accountability
 - Missed deadlines and unresolved blockers
 - Limited visibility into departmental progress
+- Difficulty monitoring individual workloads
 - Repetitive manual reporting
 - Inconsistent data entry and record management
 
 The objective was to design a centralized, maintainable workspace that addresses these challenges without requiring an expensive project management platform.
 
+### How the system is organized
+
+<div align="center">
+
+<img src="./design/workflow.svg" alt="GreenAxis workspace organization and intended workflow" width="100%">
+
+</div>
+
+The system separates active work from completed records while bringing key operational information into centralized reporting views.
+
 ---
 
-![Workspace](https://img.shields.io/badge/03-INSIDE_THE_WORKSPACE-DCE8D8?style=for-the-badge&labelColor=49576B)
+![03](https://img.shields.io/badge/03-INSIDE%20THE%20WORKSPACE-DCE8D8?style=for-the-badge&labelColor=49576B)
 
 ## A closer look at the system
 
 ### 01 / Operations Dashboard
 
-![Executive Reporting](https://img.shields.io/badge/Executive_Reporting-DCE5ED?style=flat-square)
-![KPI Monitoring](https://img.shields.io/badge/KPI_Monitoring-DCE8D8?style=flat-square)
+![Executive Reporting](https://img.shields.io/badge/Executive%20Reporting-DCE5ED?style=flat-square)
+![KPI Monitoring](https://img.shields.io/badge/KPI%20Monitoring-DCE8D8?style=flat-square)
 
 A centralized management view displaying total tasks, completion rates, overdue items, blocked tasks, departmental progress, and team workload.
 
-<img src="screenshots/greenaxis-operations-dashboard.png" width="100%" alt="GreenAxis Operations Dashboard">
+<img src="./screenshots/greenaxis-operations-dashboard.png" alt="GreenAxis Operations Dashboard" width="100%">
 
----
+The dashboard is designed to help management identify priorities and operational bottlenecks without manually reviewing every task record.
+
+<br>
 
 ### 02 / Open Items
 
-![Task Management](https://img.shields.io/badge/Task_Management-DCE8D8?style=flat-square)
-![Deadline Tracking](https://img.shields.io/badge/Deadline_Tracking-E9E4D8?style=flat-square)
+![Task Management](https://img.shields.io/badge/Task%20Management-DCE8D8?style=flat-square)
+![Deadline Monitoring](https://img.shields.io/badge/Deadline%20Monitoring-EDE2C5?style=flat-square)
 
-An active task register with structured ownership, priority levels, start dates, deadlines, status updates, dependency references, and operational blockers.
+An active task register containing ownership, priorities, deadlines, dependencies, status, blockers, and task health indicators.
 
-<img src="screenshots/greenaxis-open-items.png" width="100%" alt="GreenAxis Open Items">
+<img src="./screenshots/greenaxis-open-items.png" alt="GreenAxis Open Items Register" width="100%">
 
----
+This module provides a structured view of ongoing responsibilities and outstanding work.
+
+<br>
 
 ### 03 / Closed Items
 
-![Record Management](https://img.shields.io/badge/Record_Management-DCE5ED?style=flat-square)
-![Historical Tracking](https://img.shields.io/badge/Historical_Tracking-DCE8D8?style=flat-square)
+![Historical Records](https://img.shields.io/badge/Historical%20Records-DCE5ED?style=flat-square)
+![Data Management](https://img.shields.io/badge/Data%20Management-E6DDEA?style=flat-square)
 
-A dedicated register for completed tasks, preserving historical records, completion dates, and ownership information.
+A dedicated register for completed tasks, preserving ownership, completion dates, and historical project information.
 
-<img src="screenshots/greenaxis-closed-items.png" width="100%" alt="GreenAxis Closed Items">
+<img src="./screenshots/greenaxis-closed-items.png" alt="GreenAxis Closed Items Register" width="100%">
 
----
+Separating completed records from active tasks helps maintain a cleaner operational workspace while preserving historical visibility.
 
-### 04 / Team Accountability
+<br>
 
-![Team Management](https://img.shields.io/badge/Team_Management-E9E4D8?style=flat-square)
-![Workload Analysis](https://img.shields.io/badge/Workload_Analysis-DCE5ED?style=flat-square)
+### 04 / Accountability
 
-A per-assignee breakdown of assigned tasks, completed work, open responsibilities, overdue items, blockers, and completion rates.
+![Team Management](https://img.shields.io/badge/Team%20Management-E6DDEA?style=flat-square)
+![Workload Reporting](https://img.shields.io/badge/Workload%20Reporting-DCE5ED?style=flat-square)
 
-<img src="screenshots/greenaxis-accountability.png" width="100%" alt="GreenAxis Accountability">
+An individual workload and completion breakdown showing assigned tasks, completed work, outstanding responsibilities, overdue items, and blockers.
 
----
+<img src="./screenshots/greenaxis-accountability.png" alt="GreenAxis Team Accountability" width="100%">
+
+Designed to support workload balancing, ownership visibility, and informed management decisions.
+
+<br>
 
 ### 05 / Major Deliverable Tracker
 
-![Project Coordination](https://img.shields.io/badge/Project_Coordination-DCE8D8?style=flat-square)
-![Milestone Tracking](https://img.shields.io/badge/Milestone_Tracking-E9E4D8?style=flat-square)
+![Project Coordination](https://img.shields.io/badge/Project%20Coordination-DCE8D8?style=flat-square)
+![Milestone Tracking](https://img.shields.io/badge/Milestone%20Tracking-EDE2C5?style=flat-square)
 
-A division-level progress tracker covering Solar, Wind, Permitting, and Finance, with completion percentages and milestone health indicators.
+A division-level progress tracker covering Solar, Wind, Permitting, and Finance.
 
-<img src="screenshots/greenaxis-major-deliverables.png" width="100%" alt="GreenAxis Major Deliverable Tracker">
+<img src="./screenshots/greenaxis-major-deliverables.png" alt="GreenAxis Major Deliverable Tracker" width="100%">
 
----
+Provides a high-level view of departmental completion rates and progress indicators.
+
+<br>
 
 ### 06 / Data Dictionary
 
-![Documentation](https://img.shields.io/badge/Documentation-DCE5ED?style=flat-square)
-![Data Governance](https://img.shields.io/badge/Data_Governance-DCE8D8?style=flat-square)
+![Process Documentation](https://img.shields.io/badge/Process%20Documentation-E9E4D8?style=flat-square)
+![Data Standardization](https://img.shields.io/badge/Data%20Standardization-E6DDEA?style=flat-square)
 
-Standardized field definitions and business rules designed to support consistent data entry, onboarding, and long-term system maintenance.
+A reference guide documenting field definitions, accepted values, ownership rules, and operational logic.
 
-<img src="screenshots/greenaxis-data-dictionary.png" width="100%" alt="GreenAxis Data Dictionary">
+<img src="./screenshots/greenaxis-data-dictionary.png" alt="GreenAxis Data Dictionary" width="100%">
 
----
-
-![Workflow](https://img.shields.io/badge/04-THE_OPERATIONAL_WORKFLOW-DCE5ED?style=for-the-badge&labelColor=49576B)
-
-## How the system is organized
-
-```mermaid
-flowchart TD
-    A[Task Creation] --> B[Assign Ownership and Priority]
-    B --> C[Open Items]
-    C --> D{Task Completed?}
-    D -->|No| E[Monitor Progress and Blockers]
-    E --> C
-    D -->|Yes| F[Closed Items]
-    C --> G[Operations Dashboard]
-    F --> G
-    C --> H[Team Accountability]
-    F --> H
-    C --> I[Major Deliverable Tracker]
-    F --> I
-    J[Data Dictionary] -. Business Rules .-> C
-
-    style A fill:#DCE8D8,color:#43594B
-    style C fill:#DCE5ED,color:#49576B
-    style F fill:#DCE8D8,color:#43594B
-    style G fill:#E9E4D8,color:#49576B
-    style H fill:#E9E4D8,color:#49576B
-    style I fill:#E9E4D8,color:#49576B
-```
-
-The diagram represents the intended operational workflow and reporting structure.
+Created to support consistent data entry, easier onboarding, and long-term system maintenance.
 
 ---
 
-![Features](https://img.shields.io/badge/05-SYSTEM_CAPABILITIES-DCE8D8?style=for-the-badge&labelColor=49576B)
+![04](https://img.shields.io/badge/04-SYSTEM%20CAPABILITIES-EDE2C5?style=for-the-badge&labelColor=49576B)
 
 ## Features at a glance
 
-| Capability | Description |
-|---|---|
-| Task management | Structured task records and ownership |
-| Priority management | Critical, High, Medium, and Low classifications |
-| Status tracking | Not Started, In Progress, Blocked, and Completed |
-| Deadline monitoring | Overdue task identification |
-| Dependency tracking | Reference-based task dependencies |
-| Team accountability | Individual workload and completion reporting |
-| Executive reporting | Centralized KPIs and visual summaries |
-| Milestone tracking | Departmental progress and health indicators |
-| Data standardization | Documented field definitions and business rules |
-| Workflow automation | Apps Script integration, pending validation |
+<div align="center">
+
+<img src="./design/capabilities.svg" alt="GreenAxis system capabilities including task management, reporting, accountability and workflow automation" width="100%">
+
+</div>
+
+### Operational logic
+
+- Task records use unique identifiers.
+- Each task has a designated primary assignee.
+- Champions represent accountable division leads.
+- Task priorities follow standardized classifications.
+- Overdue indicators identify incomplete tasks past their due dates.
+- Dependency IDs provide reference-based task relationships.
+- Completed records are maintained separately from active work.
+
+Dependency tracking is reference-based rather than automatically enforced.
 
 ---
 
-![Tools](https://img.shields.io/badge/06-BEHIND_THE_BUILD-DCE5ED?style=for-the-badge&labelColor=49576B)
+![05](https://img.shields.io/badge/05-THE%20TOOLKIT-E6DDEA?style=for-the-badge&labelColor=49576B)
 
 ## Tools and skills applied
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<div align="center">
 
-### Technical
+<img src="./design/skills.svg" alt="Technical and business operations skills applied to the GreenAxis project" width="100%">
 
-- Google Sheets
-- Google Apps Script
-- Spreadsheet formulas
-- Conditional formatting
-- Data validation
-- Dashboard visualization
-- Structured data management
+</div>
 
-</td>
-<td width="50%" valign="top">
+### Technology stack
 
-### Business & Operations
-
-- Business process design
-- Project coordination
-- Operational reporting
-- Task and priority management
-- Team accountability
-- Process documentation
-- Workflow improvement
-
-</td>
-</tr>
-</table>
+![Google Sheets](https://img.shields.io/badge/Google%20Sheets-DCE8D8?style=for-the-badge&logo=googlesheets&logoColor=49576B)
+![Google Apps Script](https://img.shields.io/badge/Google%20Apps%20Script-DCE5ED?style=for-the-badge&logo=googleappsscript&logoColor=49576B)
+![Google Workspace](https://img.shields.io/badge/Google%20Workspace-EDE2C5?style=for-the-badge&logo=google&logoColor=49576B)
+![GitHub](https://img.shields.io/badge/GitHub-E6DDEA?style=for-the-badge&logo=github&logoColor=49576B)
 
 ---
 
-![Notes](https://img.shields.io/badge/07-PROJECT_NOTES-DCE8D8?style=for-the-badge&labelColor=49576B)
+![06](https://img.shields.io/badge/06-BEHIND%20THE%20BUILD-DCE5ED?style=for-the-badge&labelColor=49576B)
 
-## Scope and limitations
+## Designed with the people using it in mind
 
-GreenAxis Energy is an independent demonstration project built using simulated business records.
+This project reflects my approach to business operations: build systems that are practical, organized, easy to understand, and maintainable.
 
-- Task dependencies are reference-based and are not automatically enforced.
-- Dashboard figures reflect illustrative data rather than actual business performance.
-- Automation behavior requires further validation before production deployment.
-- The workspace can be adapted to different industries and operational requirements.
+Rather than introducing unnecessary complexity, the workspace focuses on four principles:
+
+> **Clarity.** Make information easy to find and understand.
+
+> **Accountability.** Give every responsibility a clear owner.
+
+> **Visibility.** Make progress, deadlines, and blockers easier to monitor.
+
+> **Consistency.** Establish documented rules that support reliable operations.
+
+### Project scope and limitations
+
+This is an independent portfolio demonstration built around a fictional business and simulated operational data.
+
+The screenshots illustrate the workspace design and sample reporting outputs. Google Apps Script automation requires further functional validation before production use.
+
+The project does not represent a live client implementation or measured business performance improvements.
+
+---
+
+![07](https://img.shields.io/badge/07-EXPLORE%20THE%20PROJECT-DCE8D8?style=for-the-badge&labelColor=49576B)
+
+## Take a look inside
+
+<div align="center">
+
+<a href="https://docs.google.com/spreadsheets/d/1SYCM_exF-We3dLR6ql4Oky4aXHipGcwaAVn_unMTmWU/edit?usp=sharing">
+<img src="https://img.shields.io/badge/OPEN%20GOOGLE%20SHEETS%20WORKSPACE-49576B?style=for-the-badge&logo=googlesheets&logoColor=white">
+</a>
+
+<br><br>
+
+<sub>View-only portfolio demonstration</sub>
+
+</div>
 
 ---
 
 <div align="center">
 
-## Explore the workspace
-
-*Good systems make good work easier.*
-
-[![Open workspace](https://img.shields.io/badge/OPEN_GOOGLE_SHEETS_WORKSPACE-49576B?style=for-the-badge&logo=googlesheets&logoColor=white)](https://docs.google.com/spreadsheets/d/1SYCM_exF-We3dLR6ql4Oky4aXHipGcwaAVn_unMTmWU/edit?usp=sharing)
-
----
-
-**Designed and developed by Paula Florentino**
+### Built by Paula Florentino
 
 Business Operations & Systems Specialist
 
-[![GitHub](https://img.shields.io/badge/Portfolio-DCE8D8?style=for-the-badge&logo=github&logoColor=43594B)](https://github.com/paulatraehnikki)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-DCE5ED?style=for-the-badge&logo=linkedin&logoColor=49576B)](https://linkedin.com/in/paulaflorentino)
-[![Email](https://img.shields.io/badge/Email-E9E4D8?style=for-the-badge&logo=gmail&logoColor=49576B)](mailto:traehflorentino@gmail.com)
+*Organizing the details. Improving the process. Connecting the moving parts.*
 
-<sub>Built with purpose. Organized with intention.</sub>
+<a href="https://github.com/paulatraehnikki">
+<img src="https://img.shields.io/badge/MORE%20OF%20MY%20WORK-DCE8D8?style=for-the-badge&logo=github&logoColor=49576B">
+</a>
+<a href="https://www.linkedin.com/in/paulaflorentino">
+<img src="https://img.shields.io/badge/LET'S%20CONNECT-DCE5ED?style=for-the-badge&logo=linkedin&logoColor=49576B">
+</a>
+<a href="mailto:traehflorentino@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL%20ME-E6DDEA?style=for-the-badge&logo=gmail&logoColor=49576B">
+</a>
+
+<br><br>
+
+<sub>SELECTED WORK / 01 · BUSINESS OPERATIONS & SYSTEMS</sub>
 
 </div>
